@@ -1,6 +1,6 @@
-# Hi there, I'm Devansh 👋
+# Hi there, I'm Jaime 👋
 
-- 🌱 I'm currently learning Web Development and Machine Learning
+- 🌱 I'm currently learning to be a teacher
 - ➡️ I'm looking to collaborate on Web Dev Projects 
 - 📫 To contact me: <a href = "https://www.linkedin.com/in/devansh-kant-kashyap-889742319/" >LinkedIn</a> 
 
